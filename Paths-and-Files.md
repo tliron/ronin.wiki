@@ -27,3 +27,16 @@ to change the base path of `glob()` to something other than the input path. Or, 
 individual path:
 
     input_path('resources/logo.png')
+
+Executable Paths
+----------------
+
+Rōnin insists on using _full paths_ to all executables, whether they are specified in the Ninja file
+or when it calls external tools. (It's sad how many build systems break this very basic security
+principle.) You should do it, too! Rōnin can help by providing you with a
+`which()` function:
+
+    rsync_command = which('rsync')
+
+It's up to you, of course, to make sure that `which()` returns a permissible result. Checking the
+directory prefix (is it in a system dir, like `/usr/bin/`?) may be good enough.
