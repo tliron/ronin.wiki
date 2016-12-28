@@ -28,7 +28,7 @@ the parent context, allowing you to override them but _not_ change them:
         ctx.myproject.a = 'hello1'
         myfunc()
         print ctx.myproject.a
-        print ctx.get('myproject.a')
+        print ctx.get('myproject.b')
 
 This will output:
 
