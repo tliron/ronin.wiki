@@ -1,5 +1,5 @@
-Rōnin Manual
-============
+Using Rōnin
+===========
 
 * [The Basics](The Basics)
 * [Interdependencies](Interdependencies)
