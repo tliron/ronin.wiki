@@ -20,15 +20,15 @@ the parent context, allowing you to override them but _not_ change them:
 
     def myfunc():
         with new_context() as ctx:
-            print 'myfunc:', ctx.myproiect.a
-            ctx.myproiect.a = 'hello2'
-            ctx.myproiect.b = 'hello3'
+            print 'myfunc:', ctx.myproject.a
+            ctx.myproject.a = 'hello2'
+            ctx.myproject.b = 'hello3'
 
     with new_context() as ctx:
-        ctx.myproiect.a = 'hello1'
+        ctx.myproject.a = 'hello1'
         myfunc()
-        print ctx.myproiect.a
-        print ctx.get('myproiect.a')
+        print ctx.myproject.a
+        print ctx.get('myproject.a')
 
 This will output:
 
