@@ -1,13 +1,13 @@
-One of the great things about Python is that it is a _procedural_ language: it's very easy to read
-it and understand what's going on, one step at a time.
+One of the great things about Python is that it is a _procedural_ language: programs are easy to read
+and understand, as things happen one step at a time.
 
 But this could be seen as a limitation for build scripts, which have traditionally used
 _declarative_ DSLs. Sometimes you want to do something _first_ but you want the behavior there to
 depend on something that might happen _later_.
 
 For example, a complex project may combine several compilation phases (compiling different
-programming languages), and then some a complex linking phase, which may be constructed entirely
-differently depending on the platform (Linux, Windows, etc.). Actually, the way you structure the
+programming languages), and then a complex linking phase, which may be constructed entirely
+differently depending on the platform (Linux, Windows, etc.). Also, the way you structure the
 linking phase may mean that certain things in the compilation phases would also need to change. 
 
 Of course, there are procedural solutions to this: `if` statements, and more `if` statements, and
