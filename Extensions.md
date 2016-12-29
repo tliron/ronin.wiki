@@ -1,5 +1,5 @@
 The most common way to create reusable code in Rōnin is via "extensions". Extensions are most
-commonly thought of as "libraries" when compiling/linking source code, but what actually do is
+commonly thought of as "libraries" when compiling/linking source code, but what they actually do is
 manipulate the phase and its executor. Extensions often add/remove command line arguments, change
 the inputs list, relate the phase to another phase, etc. But, really, the sky's the limit!
 
