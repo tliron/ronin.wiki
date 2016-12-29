@@ -12,8 +12,7 @@ You can always access the currently attached context by using `current_context()
     with current_context() as ctx:
 
 When you do this, the `ctx` is treated as _immutable_ by default: if you try to change its values,
-you will get an exception. The reason for this is to avoid bugs: changing values somewhere else in
-your code can lead to unexpected behavior.
+you will get an exception. The reason for this is to avoid bugs: unknown code somewhere (hooks, lambdas) that changes values could otherwise lead to unexpected behavior.
 
 Contexts are _nested_ by default. So, if you create a new context, it will inherit all values from
 the parent context, allowing you to override them but _not_ change them:
