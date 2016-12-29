@@ -28,7 +28,7 @@ be executed at the very end, when writing the Ninja file. The lambda always has 
 which is the _current_ context (when called), though you can ignore the context if you don't need
 it:
 
-    project.variant = lambda ctx: ctx.get('myproject.crosscompile_for') 
+    project.variant = lambda ctx: ctx.myproject.crosscompile_for
 
 There are a few helper functions to create complex lambdas for common use cases, for example a
 string join:
