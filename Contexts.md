@@ -4,8 +4,8 @@ Values in a context are always associated with a namespace, so you _must_ specif
     if ctx.build.debug: ...
     ctx.myproject.myvalue = 'hello'
 
-They are also always attached to the current thread. (You will probably never need multithreading
-in your build scripts, but keep it in mind.)
+The context and its values is also always attached to the current thread. (You will probably never need multithreading
+in your build scripts, but keep that point in mind.)
 
 You can always access the currently attached context by using `current_context()`:
 
