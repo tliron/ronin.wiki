@@ -21,6 +21,6 @@ want to treat one's outputs as the other's inputs. Use `build_if_from`:
                  build_if_from=[compile1, compile2],
                  output='myarchive')
 
-In Ninja, this is implemented as "order-only dependencies". You can also specify individual files
-using `build_if`. You can similarly use `rebuild_on` and `rebuild_on_from` to specify "implicit
-dependencies". 
+In Ninja, this is implemented as "order-only dependencies" (single bar). You can also specify individual files
+using `build_if`. You can similarly use `rebuild_on` and `rebuild_on_from` to specify Ninja "implicit
+dependencies" (double bar).
