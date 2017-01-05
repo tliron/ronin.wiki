@@ -18,7 +18,7 @@ Contexts are _nested_ by default. So, if you create a new context, it will inher
 the parent context, allowing you to override them but _not_ change them:
 
     def myfunc():
-        with new_context() as ctx:
+        with new_child_context() as ctx:
             print 'myfunc:', ctx.myproject.a
             ctx.myproject.a = 'hello2'
             ctx.myproject.b = 'hello3'
