@@ -12,7 +12,7 @@ Then there are a bunch of imports for the parts of Rōnin you are using (as well
 libraries):
 
     from ronin.cli import cli
-    from ronin.contexts import new_build_context
+    from ronin.contexts import new_context
     from ronin.gcc import GccBuild
     from ronin.phases import Phase
     from ronin.pkg_config import Package
@@ -22,7 +22,7 @@ libraries):
 All build configuration in Rōnin is handled by something called a "context", so you want to make
 sure that you're always working in one:
 
-    with new_build_context() as ctx:
+    with new_context() as ctx:
 
 (There's a lot more to say about [contexts](Contexts).)
 
