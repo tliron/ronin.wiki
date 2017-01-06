@@ -19,7 +19,7 @@ libraries):
     from ronin.projects import Project
     from ronin.utils.paths import glob
 
-All build configuration in Rōnin is handled by something called a "context", so you want to make
+All build configuration in Rōnin is handled by something called a "context," so you want to make
 sure that you're always working in one:
 
     with new_context() as ctx:
@@ -27,8 +27,8 @@ sure that you're always working in one:
 (There's a lot more to say about [contexts](Contexts).)
 
 You build your script out of a combination of "projects" (you can have several in once script), each
-producing its own Ninja file. A project comprises "phases", where each phase is associated with an
-"executor", which does the actual work (calling a command). Rōnin comes with handy executors to
+producing its own Ninja file. A project comprises "phases," where each phase is associated with an
+"executor," which does the actual work (calling a command). Rōnin comes with handy executors to
 handle most common build work: compilation, linking, copying resources, etc. You can of course
 create your own.
 
