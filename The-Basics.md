@@ -37,12 +37,12 @@ Here's a simple project, which a single phase, which uses the `GccBuild` executo
 
     project = Project('GTK+ Hello World')
     
-    build = Phase(GccBuild(),
-                  inputs=glob('src/*.c'),
-                  extensions=[Package('gtk+-3.0')],
-                  output='example_1')
-
-    project.phases['build'] = build
+    Phase(project=project,
+          name='build',
+          executor=GccBuild(),
+          inputs=glob('src/*.c'),
+          extensions=[Package('gtk+-3.0')],
+          output='example_1')
 
 Finally, you want to delegate control to the Rōnin CLI to handle the rest:
 
