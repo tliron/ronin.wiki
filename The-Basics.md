@@ -33,9 +33,9 @@ handle most common build work: compilation, linking, copying resources, etc. You
 create your own.
 
 Here's a simple project, which a single phase, which uses the `GccBuild` executor. It is from the
-["GTK+ Hello World" example](/tliron/ronin/tree/master/examples/gcc):
+["gcc GTK+ Hello World" example](/tliron/ronin/tree/master/examples/gcc):
 
-    project = Project('GTK+ Hello World')
+    project = Project('gcc GTK+ Hello World')
     
     Phase(project=project,
           name='build',
