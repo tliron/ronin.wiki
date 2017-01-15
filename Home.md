@@ -1,4 +1,4 @@
 Rōnin User Manual
 =================
 
-Use the sidebar (on the right) to choose a page.
+Use the table of contents on the right to choose a page.
