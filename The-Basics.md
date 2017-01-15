@@ -8,7 +8,15 @@ script executable it can be run directly:
 
     #!/usr/bin/env python
 
-Then there are a bunch of imports for the parts of Rōnin you are using (as well as other Python
+Make sure the script is executable:
+
+    chmod +x build.py
+
+And now you can run it:
+
+    ./build.py
+
+After that first line, there are a bunch of imports for the parts of Rōnin you are using (as well as other Python
 libraries):
 
     from ronin.cli import cli
