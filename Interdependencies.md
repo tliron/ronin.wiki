@@ -1,6 +1,6 @@
 The outputs of one phase can serve as the inputs for another. Under the hood, Ninja will know how to
-create the outputs in the most efficient order, using multiple cores of your powerful build machine.
-You can specify the relationship easily in Rōnin:
+create the outputs in the most efficient order, using multiple CPU cores when available. You can
+specify the relationship easily in Rōnin:
 
     Phase(project=project,
           name='compile',
