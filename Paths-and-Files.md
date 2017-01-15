@@ -1,10 +1,10 @@
 The context stores the essentials. Here are complete paths:
 
     ctx.paths.root # defaults to location of build script
-    ctx.paths.input # defaults to {root}
-    ctx.paths.output # defaults to {root}/build
+    ctx.paths.input # defaults to paths.root
+    ctx.paths.output # defaults to paths.root/build
 
-Here are paths relative to {output}:
+Here are paths relative to `paths.output`:
 
     ctx.paths.binary_relative
     ctx.paths.object_relative
