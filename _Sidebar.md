@@ -1,3 +1,6 @@
+Table of Contents
+-----------------
+
 * [The Basics](The Basics)
 * [Interdependencies](Interdependencies)
 * [Paths and Files](Paths and Files)
