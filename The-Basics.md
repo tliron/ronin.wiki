@@ -58,3 +58,5 @@ Finally, you want to delegate control to the Rōnin CLI to handle the rest:
 
 Note that `cli()` can accept multiple projects as arguments, in which case it will generate several
 Ninja files and build them.
+
+See [CLI](cli) for more information.
