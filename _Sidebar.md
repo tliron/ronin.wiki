@@ -2,6 +2,7 @@ Table of Contents
 -----------------
 
 * [The Basics](The Basics)
+* [CLI](CLI)
 * [Interdependencies](Interdependencies)
 * [Paths and Files](Paths and Files)
 * [Extensions](Extensions)
