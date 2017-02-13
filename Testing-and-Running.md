@@ -51,5 +51,6 @@ building tests plus running a build tool.
 You can support both `--test` and `--run` together, making sure that the tests
 run before the program run, so that it would be run only if the tests succeed.
   
-For a complete example of integrating a testing framework (Check for C), see
-the [testing example](/tliron/ronin/tree/master/examples/testing).
+For a complete example of integrating a testing framework
+([Check for C](https://libcheck.github.io/check/)), see the
+[testing example](/tliron/ronin/tree/master/examples/testing).
