@@ -6,6 +6,7 @@ Table of Contents
 * [Interdependencies](Interdependencies)
 * [Paths and Files](Paths and Files)
 * [Extensions](Extensions)
-* [Testing, Installing, and Running](Testing, Installing, and Running)
+* [Testing and Running](Testing and Running)
+* [Installing](Installing)
 * [Contexts](Contexts)
 * [Out-of-Order Execution](Out-of-Order Execution)
