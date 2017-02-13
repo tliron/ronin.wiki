@@ -47,6 +47,9 @@ Testing
 A special `--test` CLI argument can be used to turn on a run flag. You can
 interpret it as you see fit, but it would often mean adding a special phase for
 building tests plus running a build tool.
+
+You can support both `--test` and `--run` together, making sure that the tests
+run before the program run, so that it would be run only if the tests succeed.
   
 For a complete example of integrating a testing framework (Check for C), see
 the [testing example](/tliron/ronin/tree/master/examples/testing).
