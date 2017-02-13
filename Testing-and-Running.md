@@ -18,6 +18,10 @@ example of using it:
         project.run[1] = ['benchmark', 'arg1', 'arg2']
         project.run[2] = ['deploy', 'arg1', 'arg2']
 
+You would run it like so:
+
+    ./build.py --run
+
 Phase Runs
 ----------
 
@@ -50,6 +54,9 @@ building tests plus running a build tool.
 
 You can support both `--test` and `--run` together, making sure that the tests
 run before the program run, so that it would be run only if the tests succeed.
+You would invoke them like so:
+
+    ./build.py --test --run
   
 For a complete example of integrating a testing framework
 ([Check for C](https://libcheck.github.io/check/)), see the
