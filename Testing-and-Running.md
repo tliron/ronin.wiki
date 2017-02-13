@@ -14,9 +14,9 @@ A special `--run` CLI argument can be used to turn on a run flag. It is merely a
 you do not have to pay any attention to it and can have custom runs in any build. Here's an
 example of using it:
 
-   if ctx.build.run:
-       project.run[1] = ['benchmark', 'arg1', 'arg2']
-       project.run[2] = ['deploy', 'arg1', 'arg2']
+    if ctx.build.run:
+        project.run[1] = ['benchmark', 'arg1', 'arg2']
+        project.run[2] = ['deploy', 'arg1', 'arg2']
 
 Phase Runs
 ----------
