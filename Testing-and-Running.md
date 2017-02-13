@@ -1,7 +1,7 @@
 Rōnin does not integrate testing. There are just too many testing frameworks out there to
 choose from, and really no special support is need: they each involve running a special testing
-tool, and possibly a special build to support it. Instead, Rōnin provides a generic mechanism
-for running tools as well as build outputs.
+tool, and possibly a special build to support it. What Rōnin provides instead is a generic
+mechanism for running tools as well as build outputs.
 
 Project Runs
 ------------
