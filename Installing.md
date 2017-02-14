@@ -7,15 +7,13 @@ operations to run other than just copying, you may consider adding a run
 
 A special `--install` CLI argument can be used to turn on an install flag. It is merely a convenience: you do not have to pay any attention to it and can use Copy in any build. Here's an example of using it:
 
-    install_path = ctx.get('paths.install', join_path(ctx.paths.root, 'install'))
-    
     if ctx.build.install:
         Phase(project=project,
               name='install',
               executor=Copy(),
               inputs_from=['build'],
               output_strip_prefix_from='build',
-              output_path=install_path)
+              output_path=ctx.paths.install)
 
 You would run it like so:
 
