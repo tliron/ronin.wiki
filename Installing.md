@@ -1,9 +1,7 @@
-You might want your build script to also install the built output, as well as other
+You can have your build script install the built output, as well as other
 resources.
 
-To do this, you just need a phase with the ``Copy`` executor. If you have other special
-operations to run other than just copying, you may consider adding a run
-(see [running](Testing and Running) for more information).
+To do this, you just need a phase with the ``Copy`` executor.
 
 A special `--install` CLI argument can be used to turn on an install flag. It is merely a convenience: you do not have to pay any attention to it and can use Copy in any build. Here's an example of using it:
 
@@ -23,3 +21,9 @@ You would run it like so:
     ./build.py --install --set paths.install=/usr/bin
 
 See the [installing example](/tliron/ronin/tree/master/examples/installing) for more details.
+
+If you have other special operations to run other than just copying, you may consider adding a run
+(see [running](Testing and Running) for more information). For example:
+
+    if ctx.build.install:
+        project.run[2] = ['update-desktop', 'arg1', 'arg2']
