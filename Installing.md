@@ -19,6 +19,6 @@ A special `--install` CLI argument can be used to turn on an install flag. It is
 
 You would run it like so:
 
-   ./build.py --install --set paths.install=/usr/bin
+    ./build.py --install --set paths.install=/usr/bin
 
 See the [installing example](/tliron/ronin/tree/master/examples/installing) for more details.
