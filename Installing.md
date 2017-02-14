@@ -15,6 +15,9 @@ A special `--install` CLI argument can be used to turn on an install flag. It is
               output_strip_prefix_from='build',
               output_path=ctx.paths.install)
 
+Note the use of ``output_strip_prefix_from=`` which makes sure we remove the output path. Without it, the Copy
+would still work but would add extra directories, which we might not want.
+
 You would run it like so:
 
     ./build.py --install --set paths.install=/usr/bin
