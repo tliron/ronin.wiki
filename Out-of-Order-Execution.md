@@ -33,15 +33,14 @@ it:
 There are a few helper functions to create complex lambdas for common use cases, for example a
 string join:
 
-    command_line = join_later(['--no-warning',
-                               lambda _: get_platform_flag()],
+    command_line = join_later(['--no-warning', lambda _: get_platform_flag()],
                                separator=',')
 
 In these cases, even the arguments can be lambdas! This includes the elements of the array to join,
 and even the separator string. Interpolation:
 
-    announce = interpolate_later('moving file %s to %s', file,
-                                 lambda ctx: ctx.myproject.dest))
+    announce = format_later('moving file {0} to {1}',
+                             file, lambda ctx: ctx.myproject.dest))
 
 Note that we call it "lambda", but it can really be any Python callable: a full function, or even a
 class that implements `__call__`.
