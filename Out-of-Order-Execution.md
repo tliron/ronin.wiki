@@ -37,10 +37,10 @@ string join:
                                separator=',')
 
 In these cases, even the arguments can be lambdas! This includes the elements of the array to join,
-and even the separator string. Interpolation:
+and even the separator string. String formatting:
 
     announce = format_later('moving file {0} to {1}',
-                             file, lambda ctx: ctx.myproject.dest))
+                            file, lambda ctx: ctx.myproject.dest))
 
 Note that we call it "lambda", but it can really be any Python callable: a full function, or even a
 class that implements `__call__`.
