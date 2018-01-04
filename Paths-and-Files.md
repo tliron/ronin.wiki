@@ -38,5 +38,4 @@ principle.) You should do it, too! Rōnin can help by providing you with a
 
     rsync_command = which('rsync')
 
-It's up to you, of course, to make sure that `which()` returns a permissible result. Checking the
-directory prefix (is it in a system dir, like `/usr/bin/`?) may be good enough.
+For even more security, you can add your own code to make sure that `which()` returns a permissible result. Checking the directory prefix (is it in a system dir, like `/usr/bin/`?) may be good enough.
