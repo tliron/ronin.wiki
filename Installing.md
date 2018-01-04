@@ -23,7 +23,7 @@ You would run it like so:
 See the [installing example](/tliron/ronin/tree/master/examples/installing) for more details.
 
 If you have other special operations to run other than just copying, you may consider adding a run
-(see [running](Testing and Running) for more information). For example:
+(see [running](Testing-and-Running) for more information). For example:
 
     if ctx.build.install:
         project.run[2] = ['update-desktop', 'arg1', 'arg2']
