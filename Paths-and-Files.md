@@ -13,7 +13,7 @@ You can build you own paths based on these:
 
     join_path(ctx.paths.root, 'deploy', project.variant, 'debug' if ctx.build.debug else 'release') 
 
-(There is a lazy version of this, `join_path_later`. See [Out-of-Order Execution](Out-of-Order Execution) for more details.) 
+(There is a lazy version of this, `join_path_later`. See [Out-of-Order Execution](Out-of-Order-Execution) for more details.) 
 
 Most of your work will be about gathering input files, since the executors will by default use the
 output paths in the context. The most important utility for gathering files is glob, which returns
