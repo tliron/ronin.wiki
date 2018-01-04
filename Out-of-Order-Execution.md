@@ -1,5 +1,5 @@
 One of the great things about Python is that it is a _procedural_ language: programs are easy to read
-and understand, as things happen one step at a time.
+and understand, because they are written sequentially: one step at a time.
 
 But this could be seen as a limitation for build scripts, which have traditionally used
 _declarative_ DSLs. Sometimes you want to do something _first_ but you want the behavior there to
