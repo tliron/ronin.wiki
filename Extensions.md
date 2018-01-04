@@ -5,10 +5,12 @@ the inputs list, relate the phase to another phase, etc. But, really, the sky's 
 
 You attach extensions to the phase as a list. Let's add a `Package` extension:
 
-    build = Phase(GccBuild(),
-                  inputs=glob('src/**.c'),
-                  extensions=[Package('gtk+-3.0')],
-                  output='myprog')
+    Phase(project=project,
+          name='build,
+          executor=GccBuild(),
+          inputs=glob('src/**.c'),
+          extensions=[Package('gtk+-3.0')],
+          output='myprog')
 
 Extensions are smart enough to know the _type_ of command, so that different arguments would be
 added whether the executor is a compiler, a linker, or both. Note that the `extensions` list can
